@@ -10,11 +10,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&family=DM+Sans:wght@400..700&display=swap">
 <style>
   :root{
-    /* Greenhouse: sage walls, cream trim, forest green, velvet-chair berry, dusty-rose frames */
+    /* Greenhouse: sage walls, cream trim, forest green, velvet-chair berry, rose-tinted shadows */
     --ink:#2D2A24; --paper:#E3EADB; --paper2:#F6F0E5; --accent:#9C3A57; --accent-dark:#F1B9C3;
     --soft:#4F5148; --rule:#B9A27C; --onink:#F5EEE3; --onink-soft:#C9D6CC;
     --forest:#2E4F43; --leaf:#3F6B47; --mat:#FBF7EF; --blush:#F3D3D9; --berry-deep:#86304A; --rose-edge:#D98A9E;
-    --frame:#AE6A69;
     --serif:'EB Garamond',Georgia,serif; --sans:'DM Sans',Arial,sans-serif;
   }
   *{box-sizing:border-box;}
@@ -58,7 +57,7 @@
   .ways b{color:var(--ink);font-weight:700;}
 
   figure{margin:0;}
-  .shot{display:block;width:auto;max-width:100%;height:auto;max-height:54vh;border:11px solid var(--frame);padding:9px;border-radius:18px;background:var(--mat);box-shadow:0 16px 34px rgba(45,42,36,.2),0 3px 6px rgba(45,42,36,.14);}
+  .shot{display:block;width:auto;max-width:100%;height:auto;max-height:54vh;border:0;border-radius:14px;background:var(--mat);box-shadow:0 2px 4px rgba(45,42,36,.08),0 12px 28px rgba(122,68,68,.18),0 30px 60px rgba(122,68,68,.12);}
   figcaption{font-size:14px;color:var(--soft);margin-top:10px;}
   .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start;}
   .pair.wide{grid-template-columns:5fr 9fr;}
@@ -99,7 +98,7 @@
 
   @media (max-width:900px){
     html{scroll-snap-type:none;}
-    .shot{max-height:none;width:100%;border-width:8px;padding:6px;border-radius:14px;}
+    .shot{max-height:none;width:100%;border-radius:12px;}
     .shot.email{max-height:none;}
     .slide{min-height:auto;padding:72px 22px 72px;}
     .cols,.split,.pair,.pair.wide{grid-template-columns:1fr;gap:28px;}
