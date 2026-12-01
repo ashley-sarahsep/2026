@@ -50,9 +50,15 @@
   .stack{display:flex;flex-direction:column;gap:18px;}
   .item{border-top:2px solid var(--rule);padding-top:14px;display:flex;flex-direction:column;gap:6px;}
   .item h3{font-size:22px;}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px;margin-top:30px;}
+  .cards .item h3{font-size:20px;}
+  .cards p,.ways p,#jubilee .item p{font-size:clamp(15px,1.1vw,17px);line-height:1.5;}
+  .sub{font-size:clamp(20px,1.7vw,24px);margin-top:36px;}
+  .ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:12px;}
+  .ways b{color:var(--ink);font-weight:700;}
 
   figure{margin:0;}
-  .shot{display:block;width:auto;max-width:100%;height:auto;max-height:54vh;border:11px solid var(--frame);padding:9px;border-radius:2px;background:var(--mat);box-shadow:0 16px 34px rgba(45,42,36,.2),0 3px 6px rgba(45,42,36,.14);}
+  .shot{display:block;width:auto;max-width:100%;height:auto;max-height:54vh;border:11px solid var(--frame);padding:9px;border-radius:18px;background:var(--mat);box-shadow:0 16px 34px rgba(45,42,36,.2),0 3px 6px rgba(45,42,36,.14);}
   figcaption{font-size:14px;color:var(--soft);margin-top:10px;}
   .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start;}
   .pair.wide{grid-template-columns:5fr 9fr;}
@@ -93,10 +99,12 @@
 
   @media (max-width:900px){
     html{scroll-snap-type:none;}
-    .shot{max-height:none;width:100%;border-width:8px;padding:6px;}
+    .shot{max-height:none;width:100%;border-width:8px;padding:6px;border-radius:14px;}
     .shot.email{max-height:none;}
     .slide{min-height:auto;padding:72px 22px 72px;}
     .cols,.split,.pair,.pair.wide{grid-template-columns:1fr;gap:28px;}
+    .cards{grid-template-columns:1fr;gap:18px;}
+    .ways{grid-template-columns:1fr;gap:14px;}
     .stats{grid-template-columns:1fr 1fr;gap:24px;}
     .tier{grid-template-columns:1fr;gap:4px}
     .tier.t2,.tier.t3,.tier.t4,.tier.t5{margin-left:0}
@@ -156,9 +164,9 @@
     <h2 class="reveal">One platform for the people who run events, and the people who work them.</h2>
     <div class="split">
       <div class="stack">
-        <div class="item reveal"><h3>What it is</h3><p>Self-serve software for field marketing and event staffing operators: brand activations, trade shows and in-store sampling.</p></div>
-        <div class="item reveal"><h3>My part</h3><p>Product design, product management and project direction, with a developer co-founder and a QA lead. I turned research on seven competing platforms into the spec.</p></div>
-        <div class="item reveal"><h3>Where it&rsquo;s at</h3><p>The admin layer is live: client workspaces, permissions, venue and market mapping, an audit log and exports. The field-staff app is next.</p></div>
+        <div class="item reveal"><h3>What it is</h3><p>Self-serve software for the small agencies that run brand activations and in-store sampling. It follows the work end to end: set up the client, plan the activity, support it on the day, collect the results.</p></div>
+        <div class="item reveal"><h3>My part</h3><p>I own what the product is and whether it works: the spec, built from research on seven competing platforms; the testing, from a blank company through to a staffed activity; the usability principles the team builds against; and the tickets the two developers work from.</p></div>
+        <div class="item reveal"><h3>Where it&rsquo;s at</h3><p>Pre-launch, in end-to-end testing with real workflows. The operator side is built: clients, places and markets, programs, activities, staffing, checklists, check-in, recaps and exports. Next is the phone-first experience for field staff.</p></div>
       </div>
       <figure class="reveal" aria-label="The structure the product is built on">
         <div class="model" role="list">
@@ -170,7 +178,7 @@
           <div class="arrow a3" aria-hidden="true"></div>
           <div class="tier t4" role="listitem"><b>Campaign</b><span>A specific push within a program</span></div>
           <div class="arrow a4" aria-hidden="true"></div>
-          <div class="tier t5" role="listitem"><b>Activity</b><span>One event, at one place, at one time, with its staff and checklists</span></div>
+          <div class="tier t5" role="listitem"><b>Activity</b><span>One event, at one place, at one time, with its staff, checklists and recap</span></div>
         </div>
         <figcaption>The structure the product is built on: one operator, many brands, many campaigns. Pre-launch, so no screenshots yet.</figcaption>
         <div class="chips" aria-label="Product principles">
@@ -182,8 +190,31 @@
   </div>
 </section>
 
+<!-- 3b. Jubilee: what's in it -->
+<section class="slide" id="jubilee-features" aria-label="What&rsquo;s in Jubilee">
+  <div class="wrap">
+    <p class="eyebrow reveal">01 · Jubilee · What&rsquo;s in it</p>
+    <h2 class="reveal">Built for the whole workflow, not one slice of it.</h2>
+    <div class="cards">
+      <div class="item reveal"><h3>Places that know where they are</h3><p>US and Canadian addresses, automatic market assignment, and census-based location intelligence for every venue.</p></div>
+      <div class="item reveal"><h3>Configure once, reuse everywhere</h3><p>Custom fields and forms for places, staff, activities and recaps, with a form builder and publishing.</p></div>
+      <div class="item reveal"><h3>Results you can trust</h3><p>Recaps keep a copy of the form at submission, so editing a form later never rewrites what staff reported.</p></div>
+      <div class="item reveal"><h3>The day itself</h3><p>Check-in and check-out, pre- and post-event checklists with photo evidence and sign-off, and a live status from Scheduled to Complete.</p></div>
+      <div class="item reveal"><h3>Many brands, one login</h3><p>Each agency&rsquo;s clients are separate workspaces with their own places, programs, forms and permissions.</p></div>
+      <div class="item reveal"><h3>Reports worth sending</h3><p>CSV exports, a dashboard calendar with daily rollups, and configurable graphs per client.</p></div>
+    </div>
+    <h3 class="sub reveal">How I work on it</h3>
+    <div class="ways">
+      <p class="reveal"><b>Specified before it&rsquo;s built.</b> One written specification per domain, and every change is held to it.</p>
+      <p class="reveal"><b>Tested as a user would use it.</b> One walkthrough from an empty company to an exported recap, repeated each release.</p>
+      <p class="reveal"><b>Designed to need no manual.</b> Usability principles and a definition of done that every screen is signed off against, starting with a redesign of first-time setup.</p>
+    </div>
+    <p class="note reveal">Small team, high leverage: clear specs and clear tickets mean two developers&rsquo; time goes a long way.</p>
+  </div>
+</section>
+
 <!-- 4. Parallax -->
-<section class="slide" id="parallax" aria-label="Parallax">
+<section class="slide alt" id="parallax" aria-label="Parallax">
   <div class="wrap">
     <p class="eyebrow reveal">02 · Parallax · Sales enablement</p>
     <h2 class="reveal">Deals stall when the buyer can&rsquo;t picture the product in their own world.</h2>
@@ -202,7 +233,7 @@
 </section>
 
 <!-- 5. Parallax inside a brief -->
-<section class="slide alt" id="parallax-brief" aria-label="Inside a Parallax brief">
+<section class="slide" id="parallax-brief" aria-label="Inside a Parallax brief">
   <div class="wrap">
     <p class="eyebrow reveal">Parallax · The decisions that matter</p>
     <h2 class="reveal">It says what it doesn&rsquo;t know. Then it shows the buyer&rsquo;s day, after.</h2>
@@ -220,7 +251,7 @@
 </section>
 
 <!-- 6. Job Alert Scorer -->
-<section class="slide" id="scorer" aria-label="Job Alert Scorer">
+<section class="slide alt" id="scorer" aria-label="Job Alert Scorer">
   <div class="wrap">
     <p class="eyebrow reveal">03 · Job Alert Scorer · Open source</p>
     <h2 class="reveal">A job search tool built for people who don&rsquo;t write code.</h2>
@@ -239,7 +270,7 @@
 </section>
 
 <!-- 6b. Scorer output -->
-<section class="slide alt" id="scorer-email" aria-label="What the Job Alert Scorer sends">
+<section class="slide" id="scorer-email" aria-label="What the Job Alert Scorer sends">
   <div class="wrap">
     <p class="eyebrow reveal">Job Alert Scorer · What lands in your inbox</p>
     <h2 class="reveal">Every score explains itself.</h2>
@@ -258,7 +289,7 @@
 </section>
 
 <!-- 7. Campaign results -->
-<section class="slide" id="campaign" aria-label="Dan4Guelph campaign">
+<section class="slide alt" id="campaign" aria-label="Dan4Guelph campaign">
   <div class="wrap">
     <p class="eyebrow reveal">04 · Dan4Guelph · Campaign manager</p>
     <h2 class="reveal">A first-time trustee candidate, and the third-highest vote total in Guelph.</h2>
@@ -273,7 +304,7 @@
 </section>
 
 <!-- 8. Campaign site -->
-<section class="slide alt" id="campaign-site" aria-label="The campaign site">
+<section class="slide" id="campaign-site" aria-label="The campaign site">
   <div class="wrap">
     <p class="eyebrow reveal">Dan4Guelph · The site</p>
     <h2 class="reveal">Explain the job before asking for the vote.</h2>
@@ -291,7 +322,7 @@
 </section>
 
 <!-- 9. Also -->
-<section class="slide" id="also" aria-label="Also this year">
+<section class="slide alt" id="also" aria-label="Also this year">
   <div class="wrap">
     <p class="eyebrow reveal">Also this year</p>
     <h2 class="reveal">The less flashy work counts too.</h2>
@@ -332,7 +363,7 @@
 
 <nav class="nav" aria-label="Slide navigation">
   <button type="button" data-dir="-1" aria-label="Previous slide">&#8593;</button>
-  <span class="count" aria-live="polite">1 / 11</span>
+  <span class="count" aria-live="polite">1 / 12</span>
   <button type="button" data-dir="1" aria-label="Next slide">&#8595;</button>
 </nav>
 
