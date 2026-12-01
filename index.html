@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashley Sepers · 2026, so far</title>
+<meta name="description" content="What Ashley Sepers built in 2026: Jubilee, Parallax, the Job Alert Scorer, a school board campaign and a board seat. And how she thinks while she builds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&family=DM+Sans:wght@400..700&display=swap">
+<style>
+  :root{
+    --ink:#1D2226; --paper:#F5F1E8; --paper2:#EAE4D6; --accent:#A9431E; --accent-dark:#E08A62;
+    --soft:#4A4F55; --rule:#CFC6B4; --onink:#E9E3D5; --onink-soft:#B9B2A3;
+    --serif:'EB Garamond',Georgia,serif; --sans:'DM Sans',Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-snap-type:y proximity;scroll-behavior:smooth;}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;}
+  a{color:var(--accent);text-underline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+
+  .slide{min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;padding:72px 6vw 96px;background:var(--paper);}
+  .slide.alt{background:var(--paper2);}
+  .slide.dark{background:var(--ink);color:var(--onink);}
+  .wrap{width:100%;max-width:1240px;}
+
+  .eyebrow{font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 20px;}
+  .dark .eyebrow{color:var(--accent-dark);}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;line-height:1.08;}
+  h1{font-size:clamp(56px,9vw,128px);letter-spacing:-.01em;}
+  h2{font-size:clamp(32px,3.8vw,52px);max-width:28ch;}
+  h3{font-size:clamp(22px,2vw,28px);line-height:1.2;}
+  p{margin:0;font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:var(--soft);}
+  .dark p{color:var(--onink-soft);}
+  .lede{font-size:clamp(20px,1.9vw,28px);line-height:1.45;color:var(--ink);max-width:34ch;margin-top:28px;}
+  .dark .lede{color:var(--onink);}
+  .note{font-size:15px;margin-top:28px;color:var(--soft);}
+  .dark .note{color:var(--onink-soft);}
+
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px;}
+  .col{border-top:3px solid var(--accent);padding-top:20px;display:flex;flex-direction:column;gap:10px;}
+  .dark .col{border-top-color:var(--accent-dark);}
+  .dark .col h3{color:var(--onink);}
+
+  .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start;margin-top:36px;}
+  .stack{display:flex;flex-direction:column;gap:18px;}
+  .item{border-top:2px solid var(--rule);padding-top:14px;display:flex;flex-direction:column;gap:6px;}
+  .item h3{font-size:22px;}
+
+  figure{margin:0;}
+  .shot{display:block;width:auto;max-width:100%;height:auto;max-height:54vh;border:1px solid var(--rule);border-radius:12px;background:#FBFAF6;box-shadow:0 18px 40px rgba(29,34,38,.14);}
+  figcaption{font-size:14px;color:var(--soft);margin-top:10px;}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start;}
+  .pair.wide{grid-template-columns:5fr 9fr;}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px;}
+  .num{font-family:var(--serif);font-size:clamp(48px,6vw,88px);font-weight:600;line-height:1;color:var(--accent);}
+  .lbl{font-size:16px;line-height:1.35;color:var(--soft);margin-top:8px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+  .chip{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);}
+
+  /* Jubilee model diagram */
+  .model{display:flex;flex-direction:column;gap:0;}
+  .tier{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:center;padding:11px 18px;background:#FBFAF6;border:1.5px solid var(--rule);border-radius:10px;}
+  .tier b{font-family:var(--serif);font-size:24px;color:var(--ink);}
+  .tier span{font-size:15px;color:var(--soft);line-height:1.4;}
+  .arrow{height:22px;width:2px;background:var(--accent);margin-left:44px;position:relative;}
+  .arrow::after{content:"";position:absolute;bottom:-2px;left:-5px;border:6px solid transparent;border-top-color:var(--accent);}
+  .tier.t2{margin-left:24px}.tier.t3{margin-left:48px}.tier.t4{margin-left:72px}.tier.t5{margin-left:96px;border-color:var(--accent);}
+  .arrow.a2{margin-left:68px}.arrow.a3{margin-left:92px}.arrow.a4{margin-left:116px}.arrow.a1{margin-left:44px}
+
+  .links{display:grid;grid-template-columns:auto 1fr;gap:16px 32px;margin-top:44px;font-size:clamp(17px,1.5vw,22px);}
+  .links dt{font-weight:700;color:var(--onink);}
+  .links dd{margin:0;}
+  .links a{color:var(--accent-dark);word-break:break-word;}
+
+  /* nav */
+  .nav{position:fixed;right:20px;bottom:20px;display:flex;align-items:center;gap:6px;background:rgba(29,34,38,.88);color:var(--onink);border-radius:999px;padding:6px;z-index:10;backdrop-filter:blur(6px);}
+  .nav button{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;font-size:18px;}
+  .nav button:hover{background:rgba(255,255,255,.12);}
+  .nav .count{font-size:13px;font-variant-numeric:tabular-nums;min-width:52px;text-align:center;}
+  .progress{position:fixed;left:0;top:0;height:3px;background:var(--accent);width:0;z-index:10;transition:width .25s ease;}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+  .in .reveal{opacity:1;transform:none;}
+  .in .reveal:nth-child(2){transition-delay:.08s}.in .reveal:nth-child(3){transition-delay:.16s}.in .reveal:nth-child(4){transition-delay:.24s}
+
+  @media (max-width:900px){
+    html{scroll-snap-type:none;}
+    .shot{max-height:none;width:100%;}
+    .slide{min-height:auto;padding:72px 22px 72px;}
+    .cols,.split,.pair,.pair.wide{grid-template-columns:1fr;gap:28px;}
+    .stats{grid-template-columns:1fr 1fr;gap:24px;}
+    .tier{grid-template-columns:1fr;gap:4px}
+    .tier.t2,.tier.t3,.tier.t4,.tier.t5{margin-left:0}
+    .arrow,.arrow.a1,.arrow.a2,.arrow.a3,.arrow.a4{margin-left:24px}
+    .links{grid-template-columns:1fr;gap:4px 0;}
+    .links dd{margin-bottom:14px;}
+    .nav{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<main>
+
+<!-- 1. Cover -->
+<section class="slide dark" id="start" aria-label="2026, so far">
+  <div class="wrap">
+    <p class="eyebrow reveal">Ashley Sepers · Guelph, Ontario</p>
+    <h1 class="reveal">2026, so far.</h1>
+    <p class="lede reveal">A co-founded platform, two tools, a school board campaign and a seat on a board. Here&rsquo;s what I built this year, and how I think while I build.</p>
+    <p class="note reveal">Scroll, or use the arrow keys. Every link opens in a new tab.</p>
+  </div>
+</section>
+
+<!-- 2. How I work -->
+<section class="slide" id="how-i-work" aria-label="How I work">
+  <div class="wrap">
+    <p class="eyebrow reveal">How I work</p>
+    <h2 class="reveal">AI does the patterned work. The thinking stays with me.</h2>
+    <div class="cols">
+      <div class="col reveal">
+        <h3>I think it through first</h3>
+        <p>I let a problem sit until I can see the whole of it: who&rsquo;s involved, what they actually need, and what will break six months from now. Then I build.</p>
+      </div>
+      <div class="col reveal">
+        <h3>I design for everyone who&rsquo;ll use it</h3>
+        <p>The person setting it up, the person who inherits it, and the person who&rsquo;s never used anything like it. If one of them gets lost, it isn&rsquo;t done.</p>
+      </div>
+      <div class="col reveal">
+        <h3>I review it like an expert</h3>
+        <p>AI is a fast collaborator and an unreliable narrator. I check what it gives me against what I know, and I build tools that are honest about what they guessed.</p>
+      </div>
+    </div>
+    <p class="note reveal">The software here was built by directing AI coding agents. The product, spec, architecture and QA decisions were mine.</p>
+  </div>
+</section>
+
+<!-- 3. Jubilee -->
+<section class="slide alt" id="jubilee" aria-label="Jubilee">
+  <div class="wrap">
+    <p class="eyebrow reveal">01 · Jubilee · Co-founder, Product · Dec 2025 to now</p>
+    <h2 class="reveal">One platform for the people who run events, and the people who work them.</h2>
+    <div class="split">
+      <div class="stack">
+        <div class="item reveal"><h3>What it is</h3><p>Self-serve software for field marketing and event staffing operators: brand activations, trade shows and in-store sampling.</p></div>
+        <div class="item reveal"><h3>My part</h3><p>Product design, product management and project direction, with a developer co-founder and a QA lead. I turned research on seven competing platforms into the spec.</p></div>
+        <div class="item reveal"><h3>Where it&rsquo;s at</h3><p>The admin layer is live: client workspaces, permissions, venue and market mapping, an audit log and exports. The field-staff app is next.</p></div>
+      </div>
+      <figure class="reveal" aria-label="The structure the product is built on">
+        <div class="model" role="list">
+          <div class="tier t1" role="listitem"><b>Operator</b><span>The field marketing business that pays for Jubilee</span></div>
+          <div class="arrow a1" aria-hidden="true"></div>
+          <div class="tier t2" role="listitem"><b>Client</b><span>Each brand the operator runs events for</span></div>
+          <div class="arrow a2" aria-hidden="true"></div>
+          <div class="tier t3" role="listitem"><b>Program</b><span>A season of work, with start and end dates</span></div>
+          <div class="arrow a3" aria-hidden="true"></div>
+          <div class="tier t4" role="listitem"><b>Campaign</b><span>A specific push within a program</span></div>
+          <div class="arrow a4" aria-hidden="true"></div>
+          <div class="tier t5" role="listitem"><b>Activity</b><span>One event, at one place, at one time, with its staff and checklists</span></div>
+        </div>
+        <figcaption>The structure the product is built on: one operator, many brands, many campaigns. Pre-launch, so no screenshots yet.</figcaption>
+        <div class="chips" aria-label="Product principles">
+          <span class="chip">Self-serve first</span><span class="chip">Dignity for field workers</span><span class="chip">Reports worth sending</span>
+        </div>
+
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Parallax -->
+<section class="slide" id="parallax" aria-label="Parallax">
+  <div class="wrap">
+    <p class="eyebrow reveal">02 · Parallax · Sales enablement</p>
+    <h2 class="reveal">Deals stall when the buyer can&rsquo;t picture the product in their own world.</h2>
+    <div class="split">
+      <div class="stack">
+        <div class="item reveal"><h3>The problem</h3><p>Most enablement makes reps fluent in the product&rsquo;s language. The buyer speaks a different one, and both sides talk past each other.</p></div>
+        <div class="item reveal"><h3>What it does</h3><p>Moves the rep into the prospect&rsquo;s position, then writes five documents from there: a brief, talking points, a demo script, a one-pager and discovery questions.</p></div>
+        <div class="item reveal"><h3>Try it</h3><p><a href="https://ashley-sarahsep.github.io/Parallax/" target="_blank" rel="noopener">Open the demo workspace</a>. Ten fictional prospects, nothing to install, no sign-up.</p></div>
+      </div>
+      <figure class="reveal">
+        <img class="shot" src="images/parallax_dash.jpg" width="1262" height="754" alt="Parallax dashboard: a pipeline of ten demo prospects by stage, with the most urgent deal flagged as up next" loading="lazy">
+        <figcaption>The dashboard, from the demo workspace.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Parallax inside a brief -->
+<section class="slide alt" id="parallax-brief" aria-label="Inside a Parallax brief">
+  <div class="wrap">
+    <p class="eyebrow reveal">Parallax · The decisions that matter</p>
+    <h2 class="reveal">It says what it doesn&rsquo;t know. Then it shows the buyer&rsquo;s day, after.</h2>
+    <div class="pair">
+      <figure class="reveal">
+        <img class="shot" src="images/parallax_unknowns.jpg" width="676" height="417" alt="A brief section listing open questions and assumptions to verify, with inferred details in muted italics" loading="lazy">
+        <figcaption><b>Confirmed vs. inferred.</b> What the rep gave is stated plainly. What the AI guessed is set in muted italics, so the rep knows what to say and what to check.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img class="shot" src="images/parallax_picture.jpg" width="676" height="457" alt="A Picture This callout describing the buyer's situation after adopting the product" loading="lazy">
+        <figcaption><b>&ldquo;Picture this.&rdquo;</b> A short scene from the buyer&rsquo;s world once the problem is solved. Discovery questions are generated without the brief, so they find gaps instead of confirming what&rsquo;s already written.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Job Alert Scorer -->
+<section class="slide" id="scorer" aria-label="Job Alert Scorer">
+  <div class="wrap">
+    <p class="eyebrow reveal">03 · Job Alert Scorer · Open source</p>
+    <h2 class="reveal">A job search tool built for people who don&rsquo;t write code.</h2>
+    <div class="pair">
+      <figure class="reveal">
+        <img class="shot" src="images/scorer_start.jpg" width="835" height="680" alt="Getting-started page with a Show me simply / I'm technical toggle" loading="lazy">
+        <figcaption>Setup, with a &ldquo;show me simply&rdquo; toggle and a no-code version.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img class="shot" src="images/scorer_visual.jpg" width="815" height="734" alt="Visual guide that translates tasks people wrote into the capabilities they show" loading="lazy">
+        <figcaption>The visual guide: it scores capabilities, not keywords. The launch post reached 25K+ impressions in two days.</figcaption>
+      </figure>
+    </div>
+    <p class="note reveal"><a href="https://ashley-sarahsep.github.io/job-alert-scorer/" target="_blank" rel="noopener">Getting-started page</a> · <a href="https://github.com/ashley-sarahsep/job-alert-scorer" target="_blank" rel="noopener">Code on GitHub</a></p>
+  </div>
+</section>
+
+<!-- 7. Campaign results -->
+<section class="slide alt" id="campaign" aria-label="Dan4Guelph campaign">
+  <div class="wrap">
+    <p class="eyebrow reveal">04 · Dan4Guelph · Campaign manager</p>
+    <h2 class="reveal">A first-time trustee candidate, and the third-highest vote total in Guelph.</h2>
+    <div class="stats">
+      <div class="reveal"><div class="num">9,810</div><div class="lbl">votes for Dan</div></div>
+      <div class="reveal"><div class="num">44.3%</div><div class="lbl">of the vote in a four-way race</div></div>
+      <div class="reveal"><div class="num">3rd</div><div class="lbl">highest total in the city, behind two mayoral candidates</div></div>
+      <div class="reveal"><div class="num">4,339</div><div class="lbl">votes ahead of the incumbent board chair</div></div>
+    </div>
+    <p class="lede reveal">I designed and launched the campaign site, designed the signs, kept him on every filing deadline, and was the person he thought out loud with.</p>
+  </div>
+</section>
+
+<!-- 8. Campaign site -->
+<section class="slide" id="campaign-site" aria-label="The campaign site">
+  <div class="wrap">
+    <p class="eyebrow reveal">Dan4Guelph · The site</p>
+    <h2 class="reveal">Explain the job before asking for the vote.</h2>
+    <div class="pair wide">
+      <figure class="reveal">
+        <img class="shot" src="images/dan_hero.jpg" width="660" height="754" alt="dan4guelph.ca homepage: candidate name, role and tagline" loading="lazy">
+        <figcaption>Homepage.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img class="shot" src="images/dan_platform.jpg" width="1298" height="754" alt="dan4guelph.ca platform section, Where Dan stands" loading="lazy">
+        <figcaption>The platform, in plain language. The site also explains what a trustee does and how to vote, and has a built-in accessibility menu. <a href="https://dan4guelph.ca" target="_blank" rel="noopener">Visit dan4guelph.ca</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Also -->
+<section class="slide alt" id="also" aria-label="Also this year">
+  <div class="wrap">
+    <p class="eyebrow reveal">Also this year</p>
+    <h2 class="reveal">The less flashy work counts too.</h2>
+    <div class="cols">
+      <div class="col reveal">
+        <h3>Treasurer, Diyode Community Workshop</h3>
+        <p>Financial reports at every board meeting for Guelph&rsquo;s makerspace, plus grants, partnerships and facility upgrades. Equipment and membership policy taken to board vote. <a href="https://diyode.com/blog/directors-and-trainers/" target="_blank" rel="noopener">The board</a></p>
+      </div>
+      <div class="col reveal">
+        <h3>My portfolio site</h3>
+        <p>An interactive office you can walk around, built in four days by directing an AI coding agent. <a href="https://stepinto-ashleysoffice.com" target="_blank" rel="noopener">Step into the office</a></p>
+      </div>
+      <div class="col reveal">
+        <h3>This page</h3>
+        <p>Plain HTML on GitHub Pages: keyboard-friendly, readable on a phone, and every link opens in a new tab so you don&rsquo;t lose your place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Links -->
+<section class="slide dark" id="links" aria-label="Links and contact">
+  <div class="wrap">
+    <p class="eyebrow reveal">Have a look</p>
+    <h2 class="reveal">Everything here is live. Be nosy.</h2>
+    <dl class="links reveal">
+      <dt>Parallax</dt><dd><a href="https://ashley-sarahsep.github.io/Parallax/" target="_blank" rel="noopener">ashley-sarahsep.github.io/Parallax</a></dd>
+      <dt>Job Alert Scorer</dt><dd><a href="https://github.com/ashley-sarahsep/job-alert-scorer" target="_blank" rel="noopener">github.com/ashley-sarahsep/job-alert-scorer</a></dd>
+      <dt>Campaign site</dt><dd><a href="https://dan4guelph.ca" target="_blank" rel="noopener">dan4guelph.ca</a></dd>
+      <dt>Portfolio</dt><dd><a href="https://stepinto-ashleysoffice.com" target="_blank" rel="noopener">stepinto-ashleysoffice.com</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/ashley-sarahsep" target="_blank" rel="noopener">linkedin.com/in/ashley-sarahsep</a></dd>
+      <dt>Email</dt><dd><a href="mailto:ashley.sepers@gmail.com">ashley.sepers@gmail.com</a></dd>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<nav class="nav" aria-label="Slide navigation">
+  <button type="button" data-dir="-1" aria-label="Previous slide">&#8593;</button>
+  <span class="count" aria-live="polite">1 / 10</span>
+  <button type="button" data-dir="1" aria-label="Next slide">&#8595;</button>
+</nav>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var count=document.querySelector('.nav .count');
+  var bar=document.querySelector('.progress');
+  var current=0;
+
+  function setCurrent(i){
+    current=i;
+    if(count) count.textContent=(i+1)+' / '+slides.length;
+    if(bar) bar.style.width=((i+1)/slides.length*100)+'%';
+  }
+  function go(i){
+    i=Math.max(0,Math.min(slides.length-1,i));
+    slides[i].scrollIntoView({block:'start'});
+  }
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('in');
+          if(e.intersectionRatio>=0.5) setCurrent(slides.indexOf(e.target));
+        }
+      });
+    },{threshold:[0.15,0.5]});
+    slides.forEach(function(s){io.observe(s);});
+  } else {
+    slides.forEach(function(s){s.classList.add('in');});
+  }
+
+  document.querySelectorAll('.nav button').forEach(function(b){
+    b.addEventListener('click',function(){go(current+Number(b.getAttribute('data-dir')));});
+  });
+
+  document.addEventListener('keydown',function(e){
+    var t=e.target.tagName;
+    if(t==='INPUT'||t==='TEXTAREA') return;
+    if(['ArrowDown','ArrowRight','PageDown'].indexOf(e.key)>-1||(e.key===' '&&!e.shiftKey)){e.preventDefault();go(current+1);}
+    else if(['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key)>-1||(e.key===' '&&e.shiftKey)){e.preventDefault();go(current-1);}
+    else if(e.key==='Home'){e.preventDefault();go(0);}
+    else if(e.key==='End'){e.preventDefault();go(slides.length-1);}
+  });
+
+  setCurrent(0);
+})();
+</script>
+</body>
+</html>
