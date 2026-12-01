@@ -53,6 +53,7 @@
   figcaption{font-size:14px;color:var(--soft);margin-top:10px;}
   .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px;align-items:start;}
   .pair.wide{grid-template-columns:5fr 9fr;}
+  .shot.email{max-height:68vh;margin:0 auto;}
 
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px;}
   .num{font-family:var(--serif);font-size:clamp(48px,6vw,88px);font-weight:600;line-height:1;color:var(--accent);}
@@ -233,8 +234,27 @@
   </div>
 </section>
 
+<!-- 6b. Scorer output -->
+<section class="slide alt" id="scorer-email" aria-label="What the Job Alert Scorer sends">
+  <div class="wrap">
+    <p class="eyebrow reveal">Job Alert Scorer · What lands in your inbox</p>
+    <h2 class="reveal">Every score explains itself.</h2>
+    <div class="split">
+      <div class="stack">
+        <div class="item reveal"><h3>Ranked, not just filtered</h3><p>Strong fits, worth a shot, worth considering and passes, so the shortlist is obvious at a glance.</p></div>
+        <div class="item reveal"><h3>The reasoning is visible</h3><p>Each role shows what lines up, how the experience transfers when the title doesn&rsquo;t match, and the gaps, named rather than hidden.</p></div>
+        <div class="item reveal"><h3>Cheap to run</h3><p>A free title filter drops obvious misfits before any AI cost. The real summary this sample is based on scored 234 roles in one run.</p></div>
+      </div>
+      <figure class="reveal">
+        <img class="shot email" src="images/scorer_email.jpg" width="1440" height="1956" alt="Sample Job Alert Summary email: a strong-fit role scored 8 out of 10 with alignments, signals, transferability and gaps, then a worth-a-shot role and a list of passes" loading="lazy">
+        <figcaption>A sample summary. The candidate and companies are fictional; the format is exactly what the tool sends.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- 7. Campaign results -->
-<section class="slide alt" id="campaign" aria-label="Dan4Guelph campaign">
+<section class="slide" id="campaign" aria-label="Dan4Guelph campaign">
   <div class="wrap">
     <p class="eyebrow reveal">04 · Dan4Guelph · Campaign manager</p>
     <h2 class="reveal">A first-time trustee candidate, and the third-highest vote total in Guelph.</h2>
@@ -249,7 +269,7 @@
 </section>
 
 <!-- 8. Campaign site -->
-<section class="slide" id="campaign-site" aria-label="The campaign site">
+<section class="slide alt" id="campaign-site" aria-label="The campaign site">
   <div class="wrap">
     <p class="eyebrow reveal">Dan4Guelph · The site</p>
     <h2 class="reveal">Explain the job before asking for the vote.</h2>
@@ -267,7 +287,7 @@
 </section>
 
 <!-- 9. Also -->
-<section class="slide alt" id="also" aria-label="Also this year">
+<section class="slide" id="also" aria-label="Also this year">
   <div class="wrap">
     <p class="eyebrow reveal">Also this year</p>
     <h2 class="reveal">The less flashy work counts too.</h2>
@@ -308,7 +328,7 @@
 
 <nav class="nav" aria-label="Slide navigation">
   <button type="button" data-dir="-1" aria-label="Previous slide">&#8593;</button>
-  <span class="count" aria-live="polite">1 / 10</span>
+  <span class="count" aria-live="polite">1 / 11</span>
   <button type="button" data-dir="1" aria-label="Next slide">&#8595;</button>
 </nav>
 
